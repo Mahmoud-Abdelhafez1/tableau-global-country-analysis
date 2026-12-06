@@ -6,6 +6,8 @@
 **Live Interactive Dashboard:** [View on Tableau Public](https://public.tableau.com/views/Mini_Project_17928596175180/Map-GDPperCapita?:language=en-US&:display_count=n&:origin=viz_share_link)  
 **Video Walkthrough:** [Watch Demo on Google Drive](https://drive.google.com/file/d/11xLWUSxmblUR-XuBVQcHj-YBDbkRWNIC/view?usp=sharing)
 
+**Interactive Case Study:** [View on Portfolio Website](https://mahmoud-abdelhafez1.github.io/mahmoud-portfolio/projects/tableau-country-comparison.html)
+
 ---
 
 ## 1. Project Overview
